@@ -1,0 +1,12 @@
+name = "VehicleLockSystem"
+description = "Vehicle Lock System für LuckyV"
+author = "Julian Einzinger"
+
+type = 'js'
+main = 'server/server.js'
+client-main = 'client/client.js'
+
+client-files = [
+    'client/*',
+    'client/sounds/*'
+]
