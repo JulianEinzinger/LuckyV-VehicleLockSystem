@@ -1,0 +1,23 @@
+{
+    "compilerOptions": {
+        "rootDir": "./src",
+        "outDir": "./dist",
+        "module": "esNext",
+        "target": "esNext",
+        "moduleResolution": "node",
+
+        "typeRoots": [
+            "./node_modules/@altv"
+        ],
+
+        "experimentalDecorators": true,
+        "emitDecoratorMetadata": true,
+
+        "allowSyntheticDefaultImports": true,
+        
+        "removeComments": true,
+        "noImplicitReturns": true
+    },
+    "include": ["**/*.ts"],
+    "exclude": ["node_modules", "**/*.spec.ts", "**/*.json"]
+}
