@@ -3,10 +3,10 @@ description = "Vehicle Lock System für LuckyV"
 author = "Julian Einzinger"
 
 type = 'js'
-main = 'server/server.js'
-client-main = 'client/client.js'
+main = 'dist/server/server.js'
+client-main = 'dist/client/client.js'
 
 client-files = [
-    'client/*',
-    'client/sounds/*'
+    'dist/client/*',
+    'assets/audio/*'
 ]
