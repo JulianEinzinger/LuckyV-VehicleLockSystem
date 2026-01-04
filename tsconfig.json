@@ -16,7 +16,9 @@
         "allowSyntheticDefaultImports": true,
         
         "removeComments": true,
-        "noImplicitReturns": true
+        "noImplicitReturns": true,
+        "noImplicitAny": true,
+        "strict": true
     },
     "include": ["**/*.ts"],
     "exclude": ["node_modules", "**/*.spec.ts", "**/*.json"]
