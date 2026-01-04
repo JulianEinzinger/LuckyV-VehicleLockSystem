@@ -1,0 +1,24 @@
+{
+  "name": "vehiclelocksystem",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JulianEinzinger/LuckyV-VehicleLockSystem.git"
+  },
+  "author": "Julian Einzinger",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/JulianEinzinger/LuckyV-VehicleLockSystem/issues"
+  },
+  "homepage": "https://github.com/JulianEinzinger/LuckyV-VehicleLockSystem#readme",
+  "description": "Vehicle Lock System For AltV Server",
+  "devDependencies": {
+    "@altv/types-client": "^16.6.0",
+    "@altv/types-natives": "^16.2.1",
+    "typescript": "^5.9.3"
+  }
+}
